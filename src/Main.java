@@ -86,6 +86,6 @@ void main() {
     double  kriStinadiff = (kriStinaincrease*12.0)-kriStinayear;
     System.out.println("Маша теперь получает "+ maShaincriease+ "рублей .Годовой доход вырос на "+ maShadiff);
     System.out.println("Денис теперь получает "+ deNisincriease+ "рублей .Годовой доход вырос на "+ deNisdiff);
-    System.out.println("Кристина теперь получает "+ kriStinaincrease+ "рублей .Годовой доход вырос на "+ kriStinadiff);
+    System.out.println("Кристина теперь получает ."+ kriStinaincrease+ "рублей .Годовой доход вырос на "+ kriStinadiff);
 
 }
